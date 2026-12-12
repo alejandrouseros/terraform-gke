@@ -1,7 +1,7 @@
 
 variable "gcp-project" {
   description = "GCP project"
-  default     = "icai2025"
+  default     = "imat-td-2026-202307631"
 }
 
 variable "gcp-network" {
@@ -12,17 +12,17 @@ variable "gcp-network" {
 variable "gcp-region" {
   description = "GCP region"
   type        = string
-  default     = "us-central1"
+  default     = "europe-west4"
 }
 variable "gcp-zone" {
   description = "GCP zone"
   type        = string
-  default     = "us-central1-a"
+  default     = "europe-west4-a"
 }
 variable "gcp-cluster-name" {
   description = "Cluster name"
   type        = string
-  default     = "jvherrera-cluster"
+  default     = "repaso_final_cluster"
 }
 
 variable "gcp-node-count" {
@@ -38,5 +38,5 @@ variable "gcp-node-size" {
 variable "gcp-bucket-name" {
   description = "Bucket Name"
   type        = string
-  default     = "jherrera-bucket"
+  default     = "imat-td-2026-202307631-bucket"
 }
